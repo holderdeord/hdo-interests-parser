@@ -10,10 +10,8 @@ beautifulsoup4 = "*"
 tqdm = "*"
 
 [dev-packages]
-black = "==20.8b1"
+black = "*"
 pytest = "*"
-pytest-only = "*"
-pytest-clarity = "==0.3.0a0"
 
 [requires]
-python_version = "3.8"
+python_version = "3.13"
